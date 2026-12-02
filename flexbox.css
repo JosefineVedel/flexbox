@@ -1,0 +1,162 @@
+/*HEADER*/
+body {
+  margin: 0;
+}
+
+.sideheader {
+  background-color: #f78ba766;
+}
+
+.sideheader ul {
+  display: flex; /*Sætter menupunkterne på en række */
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  list-style: none; /*Fjerner prikkerne */
+  margin: 0; /* Fjerner luft uden om listen */
+  padding: 12px 16px; /* Giver luft inde i liften */
+}
+
+.sideheader a {
+  display: block;
+  padding: 8px 0;
+  color: #2b2024;
+  text-decoration: none;
+}
+
+.sideheader a:hover {
+  text-decoration: underline;
+}
+.sideheader ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 12px 16px;
+}
+
+.sideheader li {
+  flex: 1; /* Giver hvert menupunkt meget plads  */
+  text-align: center; /*Centrerer teksten i hvert felt */
+}
+
+.sideheader li {
+  flex: 1;            /* Giver hvert menupunkt en fjerdedel af pladsen */
+  text-align: center; /* Centrerer teksten i hvert felt */
+}
+
+.sideheader a {
+  display: inline-block; /* Lader stregen følge tekstens bredde */
+  font-family: Arial, sans-serif;
+  font-weight: 600;
+  color: #452b24;
+}
+
+.sideheader a:focus {
+  text-decoration: underline;     /* Viser stregen, mens du trykker */
+  text-underline-offset: 6px;      /* Giver luft mellem tekst og streg */
+  text-decoration-color: #ad4969;  /* Gør stregen mørkerosa */
+}
+
+.sideheader li + li {
+  border-left: 1px solid rgba(173, 73, 105, 0.2); /* Lys rosa skillelinje */
+}
+
+.sideheader {
+  display: flex;       /* Sætter menu og ikoner på samme række */
+  align-items: center; /* Centrerer dem lodret */
+}
+
+.sideheader nav {
+  flex: 1;             /* Lader menuen fylde pladsen før ikonerne */
+}
+
+.header-ikoner {
+  display: flex;
+  gap: 8px;            /* Luft mellem ikonerne */
+  padding-right: 16px; /* Luft til højre kant */
+}
+
+.sideheader .header-ikoner a {
+  display: grid;
+  place-items: center;
+  width: 32px;
+}
+
+.sideheader {
+  display: flex;       /* Sætter menu og ikoner på samme række */
+  align-items: center; /* Centrerer dem lodret */
+}
+
+.sideheader nav {
+  flex: 1;             /* Lader menuen fylde pladsen til venstre */
+}
+
+.header-ikoner {
+  display: flex;
+  gap: 12px;           /* Luft mellem ikonerne */
+  padding-right: 16px;
+}
+
+.header-ikoner svg {
+  display: block;
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor; /* Giver ikonerne samme farve som teksten */
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.sideheader {
+  display: flex;       /* Sætter menu og ikoner på samme række */
+  align-items: center; /* Centrerer dem lodret */
+}
+
+.sideheader nav {
+  flex: 1;             /* Lader menuen fylde pladsen til venstre */
+}
+
+.header-ikoner {
+  display: flex;
+  gap: 12px;           /* Luft mellem ikonerne */
+  padding-right: 16px;
+}
+
+.header-ikoner svg {
+  display: block;
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor; /* Giver ikonerne samme farve som teksten */
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+body {
+  background-color: #000000;
+  color: #ffffff;
+  height: 100svh;
+  display: grid;
+  place-items: center;
+}
+
+.text {
+  font-size: 32px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  background: linear-gradient(135deg, #ffffff, #5E5E5E, #ffffff);
+  background-clip: text;
+  color: transparent;
+  background-size: 200% 100%;
+  animation: shimmer 5s linear infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
